@@ -1,0 +1,33 @@
+{
+ "n": 5719,
+ "name": "Family Genealogy Curator",
+ "function": "family genealogy curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#e9c46a",
+ "layout": "archive",
+ "port": 57190,
+ "defaults": [
+  36.0,
+  9.0,
+  2.0,
+  9.0
+ ],
+ "result": [
+  27.0,
+  3.0,
+  27.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (family tree branches)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 104 V64 M60 64 q-26 0-26-24 M60 64 q26 0 26-24 M60 82 q-18 0-18-18 M60 82 q18 0 18-18\" fill=\"none\" stroke=\"#e9c46a\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"34\" cy=\"32\" r=\"8\" fill=\"none\" stroke=\"#e9c46a\" stroke-width=\"5\"/><circle cx=\"86\" cy=\"32\" r=\"8\" fill=\"none\" stroke=\"#e9c46a\" stroke-width=\"5\"/><circle cx=\"60\" cy=\"22\" r=\"8\" fill=\"#e9c46a\"/><path d=\"M38 104 h44\" stroke=\"#e9c46a\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
